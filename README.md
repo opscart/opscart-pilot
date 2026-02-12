@@ -2,7 +2,7 @@
 
 **AI-Powered Kubernetes Workflow Designer**
 
-Design Kubernetes architectures visually, get AI-powered insights, and generate production-ready code in minutes.
+Design Kubernetes architectures visually, get AI-powered insights, and generate ready to deploy code in minutes.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black)
@@ -35,6 +35,25 @@ Design Kubernetes architectures visually, get AI-powered insights, and generate 
 - **Save/Load workflows** to browser localStorage
 - **Export workflows** as JSON
 - **Persistent sessions** across page refreshes
+
+---
+## 📸 Screenshots
+
+### Visual Workflow Designer
+![Workflow Designer](screenshots/workflow-designer.png)
+*Drag-and-drop interface for building Kubernetes architectures*
+
+### AI-Powered Analysis
+![AI Analysis](screenshots/ai-analysis.png)
+*Security scoring, cost estimation, and performance insights*
+
+### Code Generation
+![Code Generation](screenshots/code-generation.png)
+*Production-ready Kubernetes YAML and Helm charts*
+
+### Component Properties
+![Properties Panel](screenshots/component-properties.png)
+*Detailed configuration for each component*
 
 ---
 
